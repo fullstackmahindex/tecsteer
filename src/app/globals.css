@@ -307,24 +307,6 @@ p a, li a, nav a {
   animation: glowPulse 6s ease-in-out infinite;
 }
 
-/* Shimmer — single pass on hover, not looping */
-@keyframes shimmerPass {
-  0%   { transform: translateX(-100%) skewX(-12deg); }
-  100% { transform: translateX(200%) skewX(-12deg); }
-}
-
-/* Float — for decorative elements */
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50%       { transform: translateY(-8px); }
-}
-
-/* Line draw — for animated dividers */
-@keyframes lineDraw {
-  from { transform: scaleX(0); transform-origin: left; }
-  to   { transform: scaleX(1); transform-origin: left; }
-}
-
 /* ── Glitch text effect ─────────────────────────────────────────────────── */
 .glitch-text {
   position: relative;

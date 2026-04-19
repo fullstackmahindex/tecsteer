@@ -79,36 +79,7 @@ const config: Config = {
         "glow-lg":   "0 0 60px rgba(0, 102, 255, 0.35), 0 0 20px rgba(0, 102, 255, 0.2)",
       },
       animation: {
-        // Entrance — fast, physics-based
-        "fade-up":        "fadeUp 0.4s cubic-bezier(0.16,1,0.3,1) forwards",
-        "fade-in":        "fadeIn 0.35s ease-out forwards",
-        "page-fade-in":   "pageFadeIn 0.4s cubic-bezier(0.16,1,0.3,1) forwards",
-        // Utility
-        "slide-down":     "slideDown 0.25s ease-out forwards",
-        // Background
-        "background-position-spin": "background-position-spin 3000ms infinite alternate",
-      },
-      keyframes: {
-        fadeUp: {
-          "0%":   { opacity: "0", transform: "translateY(16px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-        fadeIn: {
-          "0%":   { opacity: "0" },
-          "100%": { opacity: "1" },
-        },
-        pageFadeIn: {
-          "0%":   { opacity: "0", transform: "translateY(8px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-        slideDown: {
-          "0%":   { opacity: "0", transform: "translateY(-6px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-        "background-position-spin": {
-          "0%":   { backgroundPosition: "top center" },
-          "100%": { backgroundPosition: "bottom center" },
-        },
+        // All animations handled by Framer Motion — no Tailwind animations needed
       },
       transitionTimingFunction: {
         "snappy": "cubic-bezier(0.16, 1, 0.3, 1)",

@@ -37,15 +37,6 @@ export const charChild = {
   },
 };
 
-// ── Line reveal — clip up from bottom ────────────────────────────────────
-export const lineReveal = {
-  hidden: { clipPath: "inset(100% 0% 0% 0%)" },
-  visible: {
-    clipPath: "inset(0% 0% 0% 0%)",
-    transition: { duration: 0.7, ease },
-  },
-};
-
 // ── Blur fade in — subtle, premium ───────────────────────────────────────
 export const blurFadeIn = {
   hidden: { opacity: 0, filter: "blur(8px)", y: 10 },
